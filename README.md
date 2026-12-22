@@ -1,4 +1,4 @@
-![Pravel Event Emitter: events between the classes of one process](assets/banner.png)
+![Pravel Event Emitter: events between the classes of one process](https://raw.githubusercontent.com/praveldev/event-emitter/main/assets/banner.png)
 
 # Pravel Event Emitter
 
@@ -6,12 +6,12 @@
 [![License: MIT OR Apache-2.0](https://img.shields.io/badge/license-MIT%20OR%20Apache--2.0-blue.svg)](#license)
 [![Rust 1.100+](https://img.shields.io/badge/rust-1.100%2B-orange.svg)](Cargo.toml)
 
-> **Status: in development and not ready for production.** `pravel-event-emitter` is an extension of [Pravel](https://github.com/praveldev/pravel), a Rust framework with the structure of NestJS. It is not on crates.io, and its API may change before 1.0.
+> **Status: in development and not ready for production.** `pravel-event-emitter` is an extension of [Pravel](https://github.com/praveldev/pravel), a Rust framework with the structure of NestJS. Its API may change before 1.0.
 
 `pravel-event-emitter` is the counterpart of `@nestjs/event-emitter`: events between the classes of one process. Every Rust block on this page is a doctest.
 
 ```toml
-pravel-event-emitter = { git = "https://github.com/praveldev/event-emitter" }
+pravel-event-emitter = "0.1.0"
 ```
 
 ## Emit and listen

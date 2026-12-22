@@ -8,7 +8,7 @@ description: "In-process events for pravel (Rust), the counterpart of @nestjs/ev
 ## Install
 
 ```toml
-pravel-event-emitter = { git = "https://github.com/praveldev/event-emitter" }
+pravel-event-emitter = "0.1.0"
 ```
 
 Or `pravel add pravel-event-emitter`. No features. Testing also needs `pravel-testing`.

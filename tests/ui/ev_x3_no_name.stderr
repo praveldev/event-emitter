@@ -1,0 +1,18 @@
+error[E0061]: this function takes 1 argument but 0 arguments were supplied
+ --> tests/ui/ev_x3_no_name.rs:9:7
+  |
+7 | #[injectable]
+  | ------------- argument #1 is missing
+8 | impl Listeners {
+9 |     #[on_event]
+  |       ^^^^^^^^
+  |
+note: function defined here
+ --> src/listener.rs
+  |
+  | pub fn on_event<N: ListenerName>(name: N) -> OnEvent<N> {
+  |        ^^^^^^^^
+help: provide the argument
+  |
+9 |     #[on_event(/* name */)]
+  |               ++++++++++++

@@ -1,0 +1,11 @@
+error: cannot find attribute `on_event` in this scope
+  --> tests/ui/ev_x2_no_macro.rs:10:7
+   |
+10 |     #[on_event("order.created")]
+   |       ^^^^^^^^
+   |
+note: `on_event` is imported here, but it is a function, not an attribute
+  --> tests/ui/ev_x2_no_macro.rs:3:5
+   |
+ 3 | use pravel_event_emitter::on_event;
+   |     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^

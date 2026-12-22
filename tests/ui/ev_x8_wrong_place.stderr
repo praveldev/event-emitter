@@ -1,0 +1,22 @@
+error: `#[on_event]` is not for a class that handles requests. Move the method to an `#[injectable]` class, and list that in `providers`
+  --> tests/ui/ev_x8_wrong_place.rs:10:5
+   |
+10 |     #[on_event("order.created")]
+   |     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+error: `#[on_event]` runs without a request. Move the method to an injectable class without `scope = REQUEST`
+  --> tests/ui/ev_x8_wrong_place.rs:23:5
+   |
+23 |     #[on_event("order.created")]
+   |     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+error[E0119]: conflicting implementations of trait `Discoverable` for type `Twice`
+  --> tests/ui/ev_x8_wrong_place.rs:38:1
+   |
+31 | #[injectable]
+   | ------------- first implementation here
+...
+38 | #[injectable]
+   | ^^^^^^^^^^^^^ conflicting implementation for `Twice`
+   |
+   = note: this error originates in the attribute macro `injectable` (in Nightly builds, run with -Z macro-backtrace for more info)

@@ -1,0 +1,13 @@
+error: this method is called with values: write `Created`
+  --> tests/ui/ev_x7_borrowed.rs:15:22
+   |
+15 |     fn handle(event: &Created) {
+   |                      ^^^^^^^^
+
+warning: unused import: `pravel_event_emitter::on_event`
+ --> tests/ui/ev_x7_borrowed.rs:4:5
+  |
+4 | use pravel_event_emitter::on_event;
+  |     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  |
+  = note: `#[warn(unused_imports)]` (part of `#[warn(unused)]`) on by default

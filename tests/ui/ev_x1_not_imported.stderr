@@ -1,0 +1,5 @@
+error[E0425]: cannot find function `on_event` in this scope
+ --> tests/ui/ev_x1_not_imported.rs:9:7
+  |
+9 |     #[on_event("order.created")]
+  |       ^^^^^^^^ not found in this scope

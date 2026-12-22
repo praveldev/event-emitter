@@ -1,0 +1,20 @@
+error[E0277]: this method cannot listen to an event
+  --> tests/ui/ev_x5_not_clone.rs:14:8
+   |
+10 | #[injectable]
+   | ------------- in this attribute macro expansion
+...
+14 |     fn handle(event: Created) {
+   |        ^^^^^^ not a listener
+   |
+   = help: the trait `ListenerFn<&str, _>` is not implemented for closure `{closure@$DIR/tests/ui/ev_x5_not_clone.rs:14:8: 14:14}`
+   = note: it takes the event, or nothing, and returns `()` or a `Result`. The event is `Clone`
+   = note: with an `EventKey<T>` as the name, the event is a `T`
+note: required by a bound in `OnEvent::<N>::bind`
+  --> src/listener.rs
+   |
+   | impl<N: ListenerName> OnEvent<N> {
+...
+   |     pub fn bind<A, H: ListenerFn<N, A>>(
+   |                       ^^^^^^^^^^^^^^^^ required by this bound in `OnEvent::<N>::bind`
+   = note: this error originates in the attribute macro `injectable` (in Nightly builds, run with -Z macro-backtrace for more info)
